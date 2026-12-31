@@ -1,5 +1,6 @@
 ---
-layout: post
+layout: moved
+link: https://ericbanisadr.substack.com/p/on-vibecoding-products
 title: On vibecoding products
 date: Apr 24, 2026
 styles:

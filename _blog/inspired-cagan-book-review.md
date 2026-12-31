@@ -1,5 +1,6 @@
 ---
-layout: post
+layout: moved
+link: https://ericbanisadr.substack.com/p/inspired-cagan-book-review
 date: Feb 20, 2024
 title: "Inspired by Marty Cagan"
 category: Book Review

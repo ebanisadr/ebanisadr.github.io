@@ -1,5 +1,6 @@
 ---
-layout: post
+layout: moved
+link: https://ericbanisadr.substack.com/p/operating-new-tech
 title: Operating new tech
 date: May 8, 2025
 styles: |-

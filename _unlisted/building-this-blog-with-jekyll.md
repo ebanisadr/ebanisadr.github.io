@@ -1,5 +1,6 @@
 ---
 layout: post
+permalink: /blog/building-this-blog-with-jekyll
 date: June 21, 2020
 updated: January 16, 2026
 title: Building this blog with Jekyll

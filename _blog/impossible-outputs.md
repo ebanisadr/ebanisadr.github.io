@@ -1,5 +1,6 @@
 ---
-layout: post
+layout: moved
+link: https://ericbanisadr.substack.com/p/impossible-outputs
 title: Impossible outputs
 date: May 18, 2025
 styles:

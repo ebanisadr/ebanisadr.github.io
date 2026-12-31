@@ -1,5 +1,6 @@
 ---
-layout: post
+layout: moved
+link: https://ericbanisadr.substack.com/p/bots-everywhere
 title: Bots everywhere
 date: Mar 14, 2026
 styles:

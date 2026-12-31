@@ -50,3 +50,11 @@ page `<head>`.
 
 Posts have a `date` and optionally `updated` and `category`. Updated is rendered
 after the date, and category is rendered inline after the title in smaller text.
+
+Posts that now live on Substack keep their front matter in `_blog` but use the
+`moved` layout with a `link` to the Substack post. Their old URL redirects
+there (instant refresh plus `rel=canonical`, the closest GitHub Pages gets to a
+301) and the blog index links straight to `link`.
+
+Anything in `_unlisted` is published but never listed on an index page. Set a
+`permalink` there to keep a post at its old URL.
